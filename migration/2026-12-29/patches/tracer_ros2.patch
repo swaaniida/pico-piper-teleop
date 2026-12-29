@@ -1,0 +1,26 @@
+diff --git a/tracer_base/include/tracer_base/tracer_messenger.hpp b/tracer_base/include/tracer_base/tracer_messenger.hpp
+index 94937cd..d537e3f 100644
+--- a/tracer_base/include/tracer_base/tracer_messenger.hpp
++++ b/tracer_base/include/tracer_base/tracer_messenger.hpp
+@@ -86,7 +86,7 @@ class TracerMessenger {
+     status_msg.linear_velocity = state.motion_state.linear_velocity;
+     status_msg.angular_velocity = state.motion_state.angular_velocity;
+ 
+-    //status_msg.vehicle_state = state.system_state.vehicle_state;
++    status_msg.vehicle_state = state.system_state.vehicle_state;
+     status_msg.control_mode = state.system_state.control_mode;
+     status_msg.error_code = state.system_state.error_code;
+     status_msg.battery_voltage = state.system_state.battery_voltage;
+diff --git a/tracer_msgs/msg/TracerStatus.msg b/tracer_msgs/msg/TracerStatus.msg
+index 865c407..f4c233f 100644
+--- a/tracer_msgs/msg/TracerStatus.msg
++++ b/tracer_msgs/msg/TracerStatus.msg
+@@ -13,7 +13,7 @@ float64 linear_velocity
+ float64 angular_velocity
+ 
+ # base state
+-#uint8 vehicle_state
++uint8 vehicle_state
+ uint8 control_mode
+ uint16 error_code
+ float64 battery_voltage

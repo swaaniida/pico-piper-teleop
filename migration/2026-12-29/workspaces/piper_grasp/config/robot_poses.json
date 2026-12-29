@@ -1,0 +1,35 @@
+{
+  "initial": {
+    "joints_deg": [
+      -0.174,
+      -1.797,
+      1.641,
+      0.0,
+      20.346,
+      6.159
+    ],
+    "verified_on_real_robot": false
+  },
+  "ready": {
+    "joints_deg": [
+      0,
+      63.03,
+      -31.51,
+      0,
+      0,
+      0
+    ],
+    "verified_on_real_robot": true
+  },
+  "park": {
+    "joints_deg": [
+      -0.584,
+      -1.892,
+      2.282,
+      -0.567,
+      20.411,
+      1.387
+    ],
+    "verified_on_real_robot": true
+  }
+}

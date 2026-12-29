@@ -1,0 +1,10 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: piper_umi_description
+    relative_path: urdf/piper_umi.urdf
+  srdf:
+    relative_path: config/piper_umi_d435i.srdf
+  package_settings:
+    author_name: ""
+    author_email: ""
+    generated_timestamp: 1794922939

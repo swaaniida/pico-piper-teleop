@@ -1,0 +1,22 @@
+{
+  "camera": [
+    "__RESTORE_HOME__/piper_grasp/.venv/bin/python",
+    "__RESTORE_HOME__/piper_grasp/scripts/capture_with_robot_state.py"
+  ],
+  "roi": [
+    "__RESTORE_HOME__/piper_grasp/.venv/bin/python",
+    "__RESTORE_HOME__/piper_grasp/scripts/select_grasp_roi.py"
+  ],
+  "inference": [
+    "__RESTORE_HOME__/piper_grasp/.venv/bin/python",
+    "__RESTORE_HOME__/piper_grasp/scripts/infer_graspgenx_remote.py"
+  ],
+  "fk": [
+    "__RESTORE_HOME__/piper_grasp/.venv/bin/python",
+    "__RESTORE_HOME__/piper_grasp/scripts/compute_captured_grasp_fk.py"
+  ],
+  "ik": [
+    "/usr/bin/python3",
+    "__RESTORE_HOME__/piper_grasp/scripts/check_grasp_candidates.py"
+  ]
+}

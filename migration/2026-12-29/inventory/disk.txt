@@ -1,0 +1,19 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme0n1p7   98G   63G   30G  68% /
+tmpfs           7.6G     0  7.6G   0% /dev
+tmpfs           1.6G  2.4M  1.6G   1% /run
+tmpfs           5.0M  4.0K  5.0M   1% /run/lock
+tmpfs           1.6G  124K  1.6G   1% /run/user/1000
+efivarfs        128K   11K  113K   9% /sys/firmware/efi/efivars
+/dev/nvme0n1p5   29G   21G  7.3G  75% /mnt/aomei-recovery
+/dev/nvme0n1p3  346G  275G   72G  80% /mnt/windows
+/dev/nvme0n1p4  799M  482M  318M  61% /mnt/aomei
+/dev/nvme0n1p2  396M   55M  342M  14% /boot/efi
+tmpfs           7.6G     0  7.6G   0% /tmp/codex-daemon-1000
+tmpfs           7.6G     0  7.6G   0% /home/swaaniida/.git
+tmpfs           7.6G     0  7.6G   0% /home/swaaniida/.agents
+tmpfs           7.6G     0  7.6G   0% /home/swaaniida/.aws
+tmpfs           7.6G     0  7.6G   0% /tmp/.git
+tmpfs           7.6G     0  7.6G   0% /tmp/.agents
+tmpfs           7.6G     0  7.6G   0% /tmp/.codex
+tmpfs           7.6G     0  7.6G   0% /tmp/.aws

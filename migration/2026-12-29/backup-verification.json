@@ -1,0 +1,48 @@
+{
+  "XRoboToolkit-Native-Video-Viewer.bundle": {
+    "bytes": 48855310,
+    "sha256": "645bdd4fa37088f9b6b71334ec3ef23163ba99a59f50b731e506aad089ed0e26"
+  },
+  "XRoboToolkit-PC-Service-Pybind.bundle": {
+    "bytes": 191405,
+    "sha256": "7fbe667ed4377dd080c676ad671d731c914b6b55d5edb37c5117cbf64d77d027"
+  },
+  "XRoboToolkit-RobotVision-PC.bundle": {
+    "bytes": 76158141,
+    "sha256": "4ad5a4dbf3a55683a29f5202a9fadb11e727f834b0dbf5625d796ab9241b5ecf"
+  },
+  "XRoboToolkit-Unity-Client.bundle": {
+    "bytes": 81913485,
+    "sha256": "97a14797213452fb4f440531ff8db9814b77c557afaa3727d1e966744e9f4771"
+  },
+  "agx_arm_ros.bundle": {
+    "bytes": 4175129,
+    "sha256": "ee09565ca8514607ccba49b182492e788a7c4a7272fcba03a8e406fdc41713c2"
+  },
+  "personal-files.tar": {
+    "bytes": 999516160,
+    "sha256": "31f0b4b2d7be54dbe40d53ccad6cb33bb8f9b714745a253d45e3a7fbe8489d51",
+    "members": 1001
+  },
+  "piper_sdk.bundle": {
+    "bytes": 1505029,
+    "sha256": "9a13e237f04da6e67309d4bbf7e4df93714acb4b83311aef5b97d1eebd62db18"
+  },
+  "piper_tracer.bundle": {
+    "bytes": 279810,
+    "sha256": "a434a3f1c1e31b5c3af9da53c5e2279caa13b1661884cd801d5f9fd58f9f22c6"
+  },
+  "tracer_ros2.bundle": {
+    "bytes": 26401,
+    "sha256": "b4960d7a95eba668f14420fe5f1231c06d3dc10294190c6bcae3c07c0bd68055"
+  },
+  "ugv_sdk.bundle": {
+    "bytes": 123094609,
+    "sha256": "9a77ea1931c2a3458feb56c3d274c637b63cbc8f853e6207d8c5efab2c75bf3f"
+  },
+  "workspace-data.tar": {
+    "bytes": 7768432640,
+    "sha256": "470acfc47cab0651f6d61c45f48586174984f04eed44271e53db7375fdec9c41",
+    "members": 107477
+  }
+}

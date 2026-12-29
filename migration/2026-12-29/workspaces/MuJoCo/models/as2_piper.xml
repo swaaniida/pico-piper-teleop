@@ -1,0 +1,452 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mujoco model="unitree_as2_with_agilex_piper">
+  <compiler angle="radian" autolimits="true" balanceinertia="true" />
+  <option timestep="0.002" integrator="implicitfast" cone="elliptic" impratio="10" />
+  <default>
+    <default class="hip_joint">
+      <joint damping="0.2" armature="0.026" frictionloss="1.0" />
+    </default>
+    <default class="thigh_joint">
+      <joint damping="0.2" armature="0.026" frictionloss="1.0" />
+    </default>
+    <default class="calf_joint">
+      <joint damping="0.5" armature="0.038" frictionloss="2.0" />
+    </default>
+    <default class="collision">
+      <geom group="3" priority="1" condim="6" />
+    </default>
+    <default class="foot">
+
+      </default>
+    <default class="piper_piper">
+      <joint frictionloss="0.3" armature="0.005" />
+      <position inheritrange="1" forcerange="-100 100" />
+      <default class="piper_finger">
+        <joint frictionloss="0" type="slide" />
+        <position forcerange="-10 10" />
+      </default>
+      <default class="piper_visual">
+        <geom group="2" type="mesh" contype="0" conaffinity="0" density="0" />
+      </default>
+      <default class="piper_collision">
+        <geom group="3" type="capsule" />
+      </default>
+    </default>
+  </default>
+  <asset>
+    <mesh name="base_link" content_type="model/stl" file="as2/meshes/base_link.STL" />
+    <mesh name="FL_hip" content_type="model/stl" file="as2/meshes/FL_hip.STL" />
+    <mesh name="FL_thigh" content_type="model/stl" file="as2/meshes/FL_thigh.STL" />
+    <mesh name="FL_calf" content_type="model/stl" file="as2/meshes/FL_calf.STL" />
+    <mesh name="FL_foot" content_type="model/stl" file="as2/meshes/FL_foot.STL" />
+    <mesh name="FR_hip" content_type="model/stl" file="as2/meshes/FR_hip.STL" />
+    <mesh name="FR_thigh" content_type="model/stl" file="as2/meshes/FR_thigh.STL" />
+    <mesh name="FR_calf" content_type="model/stl" file="as2/meshes/FR_calf.STL" />
+    <mesh name="FR_foot" content_type="model/stl" file="as2/meshes/FR_foot.STL" />
+    <mesh name="RL_hip" content_type="model/stl" file="as2/meshes/RL_hip.STL" />
+    <mesh name="RL_thigh" content_type="model/stl" file="as2/meshes/RL_thigh.STL" />
+    <mesh name="RL_calf" content_type="model/stl" file="as2/meshes/RL_calf.STL" />
+    <mesh name="RL_foot" content_type="model/stl" file="as2/meshes/RL_foot.STL" />
+    <mesh name="RR_hip" content_type="model/stl" file="as2/meshes/RR_hip.STL" />
+    <mesh name="RR_thigh" content_type="model/stl" file="as2/meshes/RR_thigh.STL" />
+    <mesh name="RR_calf" content_type="model/stl" file="as2/meshes/RR_calf.STL" />
+    <mesh name="RR_foot" content_type="model/stl" file="as2/meshes/RR_foot.STL" />
+    <material name="piper_gray_mat" rgba="0.59 0.59 0.59 1" />
+    <material name="piper_light_gray_mat" rgba="0.98 0.98 0.98 1" />
+    <material name="piper_light_medium_gray_mat" rgba="0.85 0.85 0.85 1" />
+    <material name="piper_dark_gray_mat" rgba="0.086 0.086 0.086 1" />
+    <material name="piper_darker_gray_mat" rgba="0.14 0.14 0.14 1" />
+    <material name="piper_white_mat" rgba="1 1 1 1" />
+    <material name="piper_red_mat" rgba="0.82 0.15 0.15 1" />
+    <material name="piper_black_mat" rgba="0 0 0 1" />
+    <material name="piper_light_blue" rgba="0.79 0.82 0.93 1" />
+    <mesh file="piper/assets/link2_0.obj" name="piper_link2_0" />
+    <mesh file="piper/assets/link2_1.obj" name="piper_link2_1" />
+    <mesh file="piper/assets/link2_2.obj" name="piper_link2_2" />
+    <mesh file="piper/assets/link2_3.obj" name="piper_link2_3" />
+    <mesh file="piper/assets/link2_4.obj" name="piper_link2_4" />
+    <mesh file="piper/assets/link2_5.obj" name="piper_link2_5" />
+    <mesh file="piper/assets/link2_6.obj" name="piper_link2_6" />
+    <mesh file="piper/assets/link2_7.obj" name="piper_link2_7" />
+    <mesh file="piper/assets/link2_8.obj" name="piper_link2_8" />
+    <mesh file="piper/assets/link2_9.obj" name="piper_link2_9" />
+    <mesh file="piper/assets/link2_10.obj" name="piper_link2_10" />
+    <mesh file="piper/assets/link2_11.obj" name="piper_link2_11" />
+    <mesh file="piper/assets/link2_12.obj" name="piper_link2_12" />
+    <mesh file="piper/assets/link2_13.obj" name="piper_link2_13" />
+    <mesh file="piper/assets/link2_14.obj" name="piper_link2_14" />
+    <mesh file="piper/assets/link2_15.obj" name="piper_link2_15" />
+    <mesh file="piper/assets/link2_16.obj" name="piper_link2_16" />
+    <mesh file="piper/assets/link2_17.obj" name="piper_link2_17" />
+    <mesh file="piper/assets/link2_18.obj" name="piper_link2_18" />
+    <mesh file="piper/assets/link2_19.obj" name="piper_link2_19" />
+    <mesh file="piper/assets/link2_20.obj" name="piper_link2_20" />
+    <mesh file="piper/assets/link2_21.obj" name="piper_link2_21" />
+    <mesh file="piper/assets/link2_22.obj" name="piper_link2_22" />
+    <mesh file="piper/assets/link2_23.obj" name="piper_link2_23" />
+    <mesh file="piper/assets/link2_24.obj" name="piper_link2_24" />
+    <mesh file="piper/assets/link2_25.obj" name="piper_link2_25" />
+    <mesh file="piper/assets/link2_26.obj" name="piper_link2_26" />
+    <mesh file="piper/assets/link2_27.obj" name="piper_link2_27" />
+    <mesh file="piper/assets/link2_28.obj" name="piper_link2_28" />
+    <mesh file="piper/assets/link2_29.obj" name="piper_link2_29" />
+    <mesh file="piper/assets/link2_30.obj" name="piper_link2_30" />
+    <mesh file="piper/assets/link2_31.obj" name="piper_link2_31" />
+    <mesh file="piper/assets/link3_0.obj" name="piper_link3_0" />
+    <mesh file="piper/assets/link3_1.obj" name="piper_link3_1" />
+    <mesh file="piper/assets/link3_2.obj" name="piper_link3_2" />
+    <mesh file="piper/assets/link3_3.obj" name="piper_link3_3" />
+    <mesh file="piper/assets/link3_4.obj" name="piper_link3_4" />
+    <mesh file="piper/assets/link3_5.obj" name="piper_link3_5" />
+    <mesh file="piper/assets/link3_7.obj" name="piper_link3_7" />
+    <mesh file="piper/assets/link3_8.obj" name="piper_link3_8" />
+    <mesh file="piper/assets/link3_9.obj" name="piper_link3_9" />
+    <mesh file="piper/assets/link3_10.obj" name="piper_link3_10" />
+    <mesh file="piper/assets/link3_11.obj" name="piper_link3_11" />
+    <mesh file="piper/assets/link3_12.obj" name="piper_link3_12" />
+    <mesh file="piper/assets/link3_13.obj" name="piper_link3_13" />
+    <mesh file="piper/assets/link3_14.obj" name="piper_link3_14" />
+    <mesh file="piper/assets/link3_15.obj" name="piper_link3_15" />
+    <mesh file="piper/assets/link3_16.obj" name="piper_link3_16" />
+    <mesh file="piper/assets/link3_17.obj" name="piper_link3_17" />
+    <mesh file="piper/assets/link3_18.obj" name="piper_link3_18" />
+    <mesh file="piper/assets/link3_19.obj" name="piper_link3_19" />
+    <mesh file="piper/assets/link3_20.obj" name="piper_link3_20" />
+    <mesh file="piper/assets/link3_21.obj" name="piper_link3_21" />
+    <mesh file="piper/assets/link3_22.obj" name="piper_link3_22" />
+    <mesh file="piper/assets/link3_23.obj" name="piper_link3_23" />
+    <mesh file="piper/assets/link3_24.obj" name="piper_link3_24" />
+    <mesh file="piper/assets/link3_25.obj" name="piper_link3_25" />
+    <mesh file="piper/assets/link3_26.obj" name="piper_link3_26" />
+    <mesh file="piper/assets/link3_27.obj" name="piper_link3_27" />
+    <mesh file="piper/assets/link3_28.obj" name="piper_link3_28" />
+    <mesh file="piper/assets/link4_2.obj" name="piper_link4_2" />
+    <mesh file="piper/assets/link4_3.obj" name="piper_link4_3" />
+    <mesh file="piper/assets/link4_4.obj" name="piper_link4_4" />
+    <mesh file="piper/assets/link4_5.obj" name="piper_link4_5" />
+    <mesh file="piper/assets/link4_6.obj" name="piper_link4_6" />
+    <mesh file="piper/assets/link5_2.obj" name="piper_link5_2" />
+    <mesh file="piper/assets/link5_3.obj" name="piper_link5_3" />
+    <mesh file="piper/assets/link5_4.obj" name="piper_link5_4" />
+    <mesh file="piper/assets/link5_5.obj" name="piper_link5_5" />
+    <mesh file="piper/assets/link5_6.obj" name="piper_link5_6" />
+    <mesh file="piper/assets/link5_7.obj" name="piper_link5_7" />
+    <mesh file="piper/assets/link5_8.obj" name="piper_link5_8" />
+    <mesh name="piper_base_link" file="piper/assets/base_link.stl" />
+    <mesh name="piper_link1" file="piper/assets/link1.stl" />
+    <mesh name="piper_link2" file="piper/assets/link2.stl" />
+    <mesh name="piper_link2_gray" file="piper/assets/link2_gray.stl" />
+    <mesh name="piper_link3" file="piper/assets/link3.stl" />
+    <mesh name="piper_link4" file="piper/assets/link4.stl" />
+    <mesh name="piper_link5" file="piper/assets/link5.stl" />
+    <mesh file="piper/assets/link6.stl" name="piper_link6" />
+    <mesh file="piper/assets/link7.stl" name="piper_link7" />
+    <mesh file="piper/assets/link8.stl" name="piper_link8" />
+    <material name="floor_material" rgba=".22 .25 .28 1" reflectance=".15" roughness=".8" />
+  </asset>
+  <worldbody>
+    <light pos="0 0 2" dir="0 0 -1" diffuse=".8 .8 .8" />
+    <geom name="floor" type="plane" size="0 0 0.05" material="floor_material" condim="3" />
+    <body name="base_link" pos="0 0 0.48">
+      <inertial pos="0.045604 -0.0009 0.020368" quat="0.00794069 0.618593 0.00566881 0.785651" mass="8.8" diaginertia="0.152525 0.137384 0.037725" />
+      <joint name="floating_base_joint" type="free" />
+      <site name="imu" pos="-0.0 0 0.0" />
+      <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="base_link" />
+      <geom size="0.1 0.112 0.07" pos="0 0 0.006" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+      <geom size="0.043" pos="0.283 0 0.078" rgba="0.79216 0.81961 0.93333 1" group="3" />
+      <geom size="0.045 0.03" pos="0.23 0 0.085" quat="0.667463 0 0.744643 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+      <body name="FL_hip" pos="0.2119 0.06 0">
+        <inertial pos="-0.0046547 -0.0088505 3.4235e-05" quat="0.554825 0.563062 0.425623 0.440426" mass="0.695" diaginertia="0.000582434 0.000550283 0.000447303" />
+        <joint class="hip_joint" name="FL_hip_joint" pos="0 0 0" axis="1 0 0" range="-0.785 0.785" actuatorfrcrange="-60 60" />
+        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="FL_hip" />
+        <body name="FL_thigh" pos="0 0.1054 0">
+          <inertial pos="-0.0060186 -0.024079 -0.0374" quat="0.987997 0.129345 0.0616652 0.0576939" mass="1.25" diaginertia="0.0061413 0.0057051 0.0012124" />
+          <joint class="thigh_joint" name="FL_thigh_joint" pos="0 0 0" axis="0 1 0" range="-2 3.492" actuatorfrcrange="-60 60" />
+          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="FL_thigh" />
+          <geom size="0.04 0.05" pos="0 -0.03 0" quat="0.707035 0.707179 0 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <geom size="0.0225 0.015 0.07" pos="-0.02 0 -0.09" quat="0.99875 0 0.0499792 0" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <geom size="0.005 0.0175 0.02" pos="-0.02 0 -0.21" quat="0.926798 0 -0.375559 0" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <body name="FL_calf" pos="0 0 -0.212">
+            <inertial pos="0.00652661 -6.44517e-08 -0.106839" quat="0.706867 -0.0184087 -0.0184087 0.706867" mass="0.265" diaginertia="0.00175128 0.00172619 5.73076e-05" />
+            <joint class="calf_joint" name="FL_calf_joint" pos="0 0 0" axis="0 1 0" range="-2.7677 -0.8133" actuatorfrcrange="-90 90" />
+            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="FL_calf" />
+            <geom size="0.013 0.025" pos="0.011 0 -0.08" quat="0.989864 0 -0.142018 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom size="0.012 0.03" pos="0.0215 0 -0.13" quat="0.99875 0 -0.0499792 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom size="0.012 0.0275" pos="0.02 0 -0.185" quat="0.997189 0 0.0749297 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom pos="0 0 -0.21344" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.69804 0.69804 0.69804 1" mesh="FL_foot" />
+            <geom size="0.028" pos="0 0 -0.21344" rgba="0.69804 0.69804 0.69804 1" group="3" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="FR_hip" pos="0.2119 -0.06 0">
+        <inertial pos="-0.0046547 0.0088505 3.4234e-05" quat="0.440426 0.425623 0.563062 0.554825" mass="0.695" diaginertia="0.000582434 0.000550283 0.000447303" />
+        <joint class="hip_joint" name="FR_hip_joint" pos="0 0 0" axis="1 0 0" range="-0.785 0.785" actuatorfrcrange="-60 60" />
+        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="FR_hip" />
+        <body name="FR_thigh" pos="0 -0.1054 0">
+          <inertial pos="-0.0060187 0.02408 -0.037399" quat="0.987996 -0.12935 0.0616633 -0.0577" mass="1.25" diaginertia="0.0061414 0.00570534 0.00121236" />
+          <joint class="thigh_joint" name="FR_thigh_joint" pos="0 0 0" axis="0 1 0" range="-2 3.492" actuatorfrcrange="-60 60" />
+          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="FR_thigh" />
+          <geom size="0.04 0.05" pos="0 0.03 0" quat="0.707035 0.707179 0 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <geom size="0.0225 0.015 0.07" pos="-0.02 0 -0.09" quat="0.99875 0 0.0499792 0" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <geom size="0.005 0.0175 0.02" pos="-0.02 0 -0.21" quat="0.926798 0 -0.375559 0" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <body name="FR_calf" pos="0 0 -0.212">
+            <inertial pos="0.00652661 -7.41026e-08 -0.106839" quat="0.706867 -0.0184087 -0.0184087 0.706867" mass="0.265" diaginertia="0.00175128 0.00172619 5.73076e-05" />
+            <joint class="calf_joint" name="FR_calf_joint" pos="0 0 0" axis="0 1 0" range="-2.7677 -0.8133" actuatorfrcrange="-90 90" />
+            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="FR_calf" />
+            <geom size="0.013 0.025" pos="0.011 0 -0.08" quat="0.989864 0 -0.142018 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom size="0.012 0.03" pos="0.0215 0 -0.13" quat="0.99875 0 -0.0499792 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom size="0.012 0.0275" pos="0.02 0 -0.185" quat="0.997189 0 0.0749297 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom pos="0 0 -0.21344" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="FR_foot" />
+            <geom size="0.028" pos="0 0 -0.21344" rgba="0.79216 0.81961 0.93333 1" group="3" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="RL_hip" pos="-0.2119 0.06 0">
+        <inertial pos="0.0046637 -0.0088505 -3.8901e-05" quat="0.439127 0.426151 0.562725 0.55579" mass="0.695" diaginertia="0.00058247 0.000550228 0.000447202" />
+        <joint class="hip_joint" name="RL_hip_joint" pos="0 0 0" axis="1 0 0" range="-0.785 0.785" actuatorfrcrange="-60 60" />
+        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="RL_hip" />
+        <body name="RL_thigh" pos="0 0.1054 0">
+          <inertial pos="-0.0068766 -0.022228 -0.039019" quat="0.990443 0.118947 0.0612549 0.0334983" mass="1.25" diaginertia="0.00621983 0.0058049 0.00118897" />
+          <joint class="thigh_joint" name="RL_thigh_joint" pos="0 0 0" axis="0 1 0" range="-1.3 4.19" actuatorfrcrange="-60 60" />
+          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="RL_thigh" />
+          <geom size="0.04 0.05" pos="0 -0.03 0" quat="0.707035 0.707179 0 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <geom size="0.0225 0.015 0.07" pos="-0.02 0 -0.09" quat="0.99875 0 0.0499792 0" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <geom size="0.005 0.0175 0.02" pos="-0.02 0 -0.21" quat="0.926798 0 -0.375559 0" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <body name="RL_calf" pos="0 0 -0.212">
+            <inertial pos="0.00652661 -6.43322e-08 -0.106839" quat="0.706867 -0.0184087 -0.0184087 0.706867" mass="0.265" diaginertia="0.00175128 0.00172619 5.73076e-05" />
+            <joint class="calf_joint" name="RL_calf_joint" pos="0 0 0" axis="0 1 0" range="-2.7677 -0.8133" actuatorfrcrange="-90 90" />
+            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="RL_calf" />
+            <geom size="0.013 0.025" pos="0.011 0 -0.08" quat="0.989864 0 -0.142018 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom size="0.012 0.03" pos="0.0215 0 -0.13" quat="0.99875 0 -0.0499792 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom size="0.012 0.0275" pos="0.02 0 -0.185" quat="0.997189 0 0.0749297 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom pos="0 0 -0.21344" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.69804 0.69804 0.69804 1" mesh="RL_foot" />
+            <geom size="0.028" pos="0 0 -0.21344" rgba="0.69804 0.69804 0.69804 1" group="3" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="RR_hip" pos="-0.2119 -0.06 0">
+        <inertial pos="0.0046637 0.0088505 -3.89e-05" quat="0.55579 0.562725 0.426151 0.439127" mass="0.695" diaginertia="0.00058247 0.000550228 0.000447202" />
+        <joint class="hip_joint" name="RR_hip_joint" pos="0 0 0" axis="1 0 0" range="-0.785 0.785" actuatorfrcrange="-60 60" />
+        <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="RR_hip" />
+        <body name="RR_thigh" pos="0 -0.1054 0">
+          <inertial pos="-0.0068763 0.022228 -0.039019" quat="0.990443 -0.118945 0.0612534 -0.0335016" mass="1.25" diaginertia="0.00621993 0.00580499 0.00118898" />
+          <joint class="thigh_joint" name="RR_thigh_joint" pos="0 0 0" axis="0 1 0" range="-1.3 4.19" actuatorfrcrange="-60 60" />
+          <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="RR_thigh" />
+          <geom size="0.04 0.05" pos="0 0.03 0" quat="0.707035 0.707179 0 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <geom size="0.0225 0.015 0.07" pos="-0.02 0 -0.09" quat="0.99875 0 0.0499792 0" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <geom size="0.005 0.0175 0.02" pos="-0.02 0 -0.21" quat="0.926798 0 -0.375559 0" type="box" rgba="0.79216 0.81961 0.93333 1" group="3" />
+          <body name="RR_calf" pos="0 0 -0.212">
+            <inertial pos="0.00652661 -7.19383e-08 -0.106839" quat="0.706867 -0.0184087 -0.0184087 0.706867" mass="0.265" diaginertia="0.00175128 0.00172619 5.73076e-05" />
+            <joint class="calf_joint" name="RR_calf_joint" pos="0 0 0" axis="0 1 0" range="-2.7677 -0.8133" actuatorfrcrange="-90 90" />
+            <geom type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="RR_calf" />
+            <geom size="0.013 0.025" pos="0.011 0 -0.08" quat="0.989864 0 -0.142018 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom size="0.012 0.03" pos="0.0215 0 -0.13" quat="0.99875 0 -0.0499792 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom size="0.012 0.0275" pos="0.02 0 -0.185" quat="0.997189 0 0.0749297 0" type="cylinder" rgba="0.79216 0.81961 0.93333 1" group="3" />
+            <geom pos="0 0 -0.21344" quat="1 0 0 0" type="mesh" contype="0" conaffinity="0" group="1" density="0" rgba="0.79216 0.81961 0.93333 1" mesh="RR_foot" />
+            <geom size="0.028" pos="0 0 -0.21344" rgba="0.79216 0.81961 0.93333 1" group="3" class="foot" />
+          </body>
+        </body>
+      </body>
+      <body name="piper_mount" pos="0.0 0.0 0.105">
+        <geom name="mount_plate" type="cylinder" size="0.075 0.012" pos="0 0 -0.012" rgba=".12 .12 .12 1" mass="0.35" />
+        <body name="piper_base_link" childclass="piper_piper" pos="0 0 0">
+          <inertial pos="-0.00979275 1.82906e-06 0.04101" quat="0.692988 -0.137524 -0.137826 0.69416" mass="0.162549" diaginertia="0.000269445 0.000227478 0.000221437" />
+          <geom class="piper_visual" density="0" mesh="piper_base_link" material="piper_gray_mat" />
+          <geom class="piper_collision" mesh="piper_base_link" />
+          <body name="piper_link1" pos="0 0 0.123" quat="0.707105 0 0 -0.707108">
+            <inertial pos="0.00131676 0.000310289 -0.00922875" quat="0.557105 0.432155 0.377373 0.600388" mass="0.097868" diaginertia="9.25942e-05 8.3083e-05 7.69469e-05" />
+            <joint name="piper_joint1" axis="0 0 1" range="-2.618 2.618" />
+            <geom class="piper_visual" density="0" mesh="piper_link1" material="piper_gray_mat" />
+            <geom class="piper_collision" mesh="piper_link1" />
+            <body name="piper_link2" quat="0.499998 0.5 -0.500002 -0.5">
+              <inertial pos="0.148794 -0.00242027 0.00175155" quat="-0.0249063 0.70684 0.00803509 0.706889" mass="0.290889" diaginertia="0.00177549 0.00173142 0.00014552" />
+              <joint name="piper_joint2" axis="0 0 1" range="0 3.14" />
+              <geom mesh="piper_link2_0" material="piper_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_1" material="piper_darker_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_2" material="piper_darker_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_3" material="piper_dark_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_4" material="piper_dark_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_5" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_6" material="piper_dark_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_7" material="piper_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_8" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_9" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_10" material="piper_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_11" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_12" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_13" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_14" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_15" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_16" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_17" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_18" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_19" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_20" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_21" material="piper_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_22" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_23" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_24" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_25" material="piper_dark_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_26" material="piper_red_mat" class="piper_visual" />
+              <geom mesh="piper_link2_27" material="piper_darker_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_28" material="piper_darker_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_29" material="piper_darker_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_30" material="piper_darker_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2_31" material="piper_light_medium_gray_mat" class="piper_visual" />
+              <geom mesh="piper_link2" class="piper_collision" />
+              <body name="piper_link3" pos="0.28358 0.028726 0" quat="0.998726 0 0 0.0504536">
+                <inertial pos="-0.0996835 0.0349477 0.000508026" quat="0.0777021 0.702287 -0.0990541 0.700674" mass="0.290848" diaginertia="0.000241946 0.000222224 0.000100384" />
+                <joint name="piper_joint3" pos="0 0 0" axis="0 0 1" range="-2.697 0" />
+                <geom mesh="piper_link3_0" material="piper_darker_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_1" material="piper_red_mat" class="piper_visual" />
+                <geom mesh="piper_link3_2" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_3" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_4" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_5" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_7" material="piper_darker_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_8" material="piper_white_mat" class="piper_visual" />
+                <geom mesh="piper_link3_9" material="piper_red_mat" class="piper_visual" />
+                <geom mesh="piper_link3_10" material="piper_white_mat" class="piper_visual" />
+                <geom mesh="piper_link3_11" material="piper_white_mat" class="piper_visual" />
+                <geom mesh="piper_link3_12" material="piper_white_mat" class="piper_visual" />
+                <geom mesh="piper_link3_13" material="piper_white_mat" class="piper_visual" />
+                <geom mesh="piper_link3_14" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_15" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_16" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_17" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_18" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_19" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_20" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_21" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_22" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_23" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_24" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_25" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_26" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_27" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3_28" material="piper_gray_mat" class="piper_visual" />
+                <geom mesh="piper_link3" class="piper_collision" />
+                <body name="piper_link4" pos="-0.24221 0.068514 0" quat="0.544767 -0.544769 -0.450809 0.450808">
+                  <inertial pos="0.000276465 -0.00102804 -0.00472831" quat="0.492305 0.505285 0.503294 0.499017" mass="0.127087" diaginertia="4.87057e-05 4.10595e-05 3.82001e-05" />
+                  <joint name="piper_joint4" axis="0 0 1" range="-1.832 1.832" />
+                  <geom mesh="piper_link4_2" material="piper_gray_mat" class="piper_visual" />
+                  <geom mesh="piper_link4_3" material="piper_darker_gray_mat" class="piper_visual" />
+                  <geom mesh="piper_link4_4" material="piper_gray_mat" class="piper_visual" />
+                  <geom mesh="piper_link4_5" material="piper_gray_mat" class="piper_visual" />
+                  <geom mesh="piper_link4_6" material="piper_gray_mat" class="piper_visual" />
+                  <geom mesh="piper_link4" class="piper_collision" />
+                  <body name="piper_link5" quat="0.707105 0.707108 0 0">
+                    <inertial pos="8.82262e-05 0.0566829 -0.0019612" quat="0.507447 0.490986 0.506887 0.494466" mass="0.144711" diaginertia="0.001 0.001 0.001" />
+                    <joint name="piper_joint5" axis="0 0 1" range="-1.22 1.22" />
+                    <geom mesh="piper_link5_2" material="piper_black_mat" class="piper_visual" />
+                    <geom mesh="piper_link5_3" material="piper_black_mat" class="piper_visual" />
+                    <geom mesh="piper_link5_4" material="piper_darker_gray_mat" class="piper_visual" />
+                    <geom mesh="piper_link5_5" material="piper_gray_mat" class="piper_visual" />
+                    <geom mesh="piper_link5_6" material="piper_light_gray_mat" class="piper_visual" />
+                    <geom mesh="piper_link5_7" material="piper_gray_mat" class="piper_visual" />
+                    <geom mesh="piper_link5_8" material="piper_gray_mat" class="piper_visual" />
+                    <geom mesh="piper_link5" class="piper_collision" />
+                    <body name="piper_link6" pos="0 0.091 0.0014165" quat="0 0 -0.707105 -0.707108">
+                      <inertial pos="0.0010312 0.0121761 0.0315481" quat="0.0230402 0.707091 0.0373344 0.70576" mass="1.2" diaginertia="0.001 0.001 0.001" />
+                      <joint name="piper_joint6" axis="0 0 1" range="-3.14 3.14" />
+                      <geom quat="0.707105 0 0 0.707108" mesh="piper_link6" material="piper_gray_mat" class="piper_visual" />
+                      <geom quat="0.707105 0 0 0.707108" mesh="piper_link6" class="piper_collision" />
+                      <body name="piper_link7" pos="0 0 0.13503" quat="1.89468e-08 1.89469e-08 0.707108 0.707105">
+                        <inertial pos="-0.000277778 -0.0467673 -0.00921029" quat="0.46134 0.536174 -0.553273 0.439968" mass="0.0264823" diaginertia="0.001 0.001 0.001" />
+                        <joint name="piper_joint7" axis="0 0 -1" class="piper_finger" range="0 0.035" />
+                        <geom mesh="piper_link7" material="piper_gray_mat" class="piper_visual" />
+                        <geom type="box" size=".012 .015 .0025" pos="0 -0.015 -0.0025" rgba="1 0 0 .2" class="piper_collision" />
+                        <geom type="box" size=".015 .015 .0025" pos="0 -0.045 -0.0025" rgba="0 0 1 .2" class="piper_collision" />
+                      </body>
+                      <body name="piper_link8" pos="0 0 0.13503" quat="1.89468e-08 -1.89469e-08 -0.707108 0.707105">
+                        <inertial pos="0.000277817 0.0467674 -0.0092103" quat="0.553273 0.439968 -0.46134 0.536174" mass="0.0264822" diaginertia="0.001 0.001 0.001" />
+                        <joint name="piper_joint8" axis="0 0 1" class="piper_finger" range="-0.035 0" />
+                        <geom mesh="piper_link8" material="piper_gray_mat" class="piper_visual" />
+                        <geom type="box" size=".012 .015 .0025" pos="0 0.015 -0.0025" rgba="1 0 0 .2" class="piper_collision" />
+                        <geom type="box" size=".015 .015 .0025" pos="0 0.045 -0.0025" rgba="0 0 1 .2" class="piper_collision" />
+                      </body>
+                    </body>
+                  </body>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+    <light name="piper_spotlight" mode="targetbodycom" target="piper_link8" pos="0 0 1" />
+  </worldbody>
+  <contact>
+    <exclude body1="piper_base_link" body2="piper_link1" />
+  </contact>
+  <equality>
+    <joint joint1="piper_joint8" joint2="piper_joint7" polycoef="0 -1 0 0 0" />
+  </equality>
+  <actuator>
+    <motor ctrlrange="-60 60" name="FR_hip" joint="FR_hip_joint" />
+    <motor ctrlrange="-60 60" name="FR_thigh" joint="FR_thigh_joint" />
+    <motor ctrlrange="-90 90" name="FR_calf" joint="FR_calf_joint" />
+    <motor ctrlrange="-60 60" name="FL_hip" joint="FL_hip_joint" />
+    <motor ctrlrange="-60 60" name="FL_thigh" joint="FL_thigh_joint" />
+    <motor ctrlrange="-90 90" name="FL_calf" joint="FL_calf_joint" />
+    <motor ctrlrange="-60 60" name="RR_hip" joint="RR_hip_joint" />
+    <motor ctrlrange="-60 60" name="RR_thigh" joint="RR_thigh_joint" />
+    <motor ctrlrange="-90 90" name="RR_calf" joint="RR_calf_joint" />
+    <motor ctrlrange="-60 60" name="RL_hip" joint="RL_hip_joint" />
+    <motor ctrlrange="-60 60" name="RL_thigh" joint="RL_thigh_joint" />
+    <motor ctrlrange="-90 90" name="RL_calf" joint="RL_calf_joint" />
+    <position name="piper_joint1" joint="piper_joint1" class="piper_piper" kp="80" kv="5" />
+    <position name="piper_joint2" joint="piper_joint2" class="piper_piper" kp="80" kv="5" />
+    <position name="piper_joint3" joint="piper_joint3" class="piper_piper" kp="80" kv="5" />
+    <position name="piper_joint4" joint="piper_joint4" class="piper_piper" kp="40" kv="5" />
+    <position name="piper_joint5" joint="piper_joint5" class="piper_piper" kp="10" kv="1.5" />
+    <position name="piper_joint6" joint="piper_joint6" class="piper_piper" kp="10" kv="1.5" />
+    <position name="piper_gripper" joint="piper_joint7" class="piper_finger" kp="40" kv="5" />
+  </actuator>
+  <sensor>
+    <jointpos name="FR_hip_pos" joint="FR_hip_joint" />
+    <jointpos name="FR_thigh_pos" joint="FR_thigh_joint" />
+    <jointpos name="FR_calf_pos" joint="FR_calf_joint" />
+    <jointpos name="FL_hip_pos" joint="FL_hip_joint" />
+    <jointpos name="FL_thigh_pos" joint="FL_thigh_joint" />
+    <jointpos name="FL_calf_pos" joint="FL_calf_joint" />
+    <jointpos name="RR_hip_pos" joint="RR_hip_joint" />
+    <jointpos name="RR_thigh_pos" joint="RR_thigh_joint" />
+    <jointpos name="RR_calf_pos" joint="RR_calf_joint" />
+    <jointpos name="RL_hip_pos" joint="RL_hip_joint" />
+    <jointpos name="RL_thigh_pos" joint="RL_thigh_joint" />
+    <jointpos name="RL_calf_pos" joint="RL_calf_joint" />
+    <jointvel name="FR_hip_vel" joint="FR_hip_joint" />
+    <jointvel name="FR_thigh_vel" joint="FR_thigh_joint" />
+    <jointvel name="FR_calf_vel" joint="FR_calf_joint" />
+    <jointvel name="FL_hip_vel" joint="FL_hip_joint" />
+    <jointvel name="FL_thigh_vel" joint="FL_thigh_joint" />
+    <jointvel name="FL_calf_vel" joint="FL_calf_joint" />
+    <jointvel name="RR_hip_vel" joint="RR_hip_joint" />
+    <jointvel name="RR_thigh_vel" joint="RR_thigh_joint" />
+    <jointvel name="RR_calf_vel" joint="RR_calf_joint" />
+    <jointvel name="RL_hip_vel" joint="RL_hip_joint" />
+    <jointvel name="RL_thigh_vel" joint="RL_thigh_joint" />
+    <jointvel name="RL_calf_vel" joint="RL_calf_joint" />
+    <jointactuatorfrc name="FR_hip_torque" joint="FR_hip_joint" />
+    <jointactuatorfrc name="FR_thigh_torque" joint="FR_thigh_joint" />
+    <jointactuatorfrc name="FR_calf_torque" joint="FR_calf_joint" />
+    <jointactuatorfrc name="FL_hip_torque" joint="FL_hip_joint" />
+    <jointactuatorfrc name="FL_thigh_torque" joint="FL_thigh_joint" />
+    <jointactuatorfrc name="FL_calf_torque" joint="FL_calf_joint" />
+    <jointactuatorfrc name="RR_hip_torque" joint="RR_hip_joint" />
+    <jointactuatorfrc name="RR_thigh_torque" joint="RR_thigh_joint" />
+    <jointactuatorfrc name="RR_calf_torque" joint="RR_calf_joint" />
+    <jointactuatorfrc name="RL_hip_torque" joint="RL_hip_joint" />
+    <jointactuatorfrc name="RL_thigh_torque" joint="RL_thigh_joint" />
+    <jointactuatorfrc name="RL_calf_torque" joint="RL_calf_joint" />
+    <framequat name="imu_quat" objtype="site" objname="imu" />
+    <gyro name="imu_gyro" site="imu" />
+    <accelerometer name="imu_acc" site="imu" />
+    <framepos name="frame_pos" objtype="site" objname="imu" />
+    <framelinvel name="frame_vel" objtype="site" objname="imu" />
+  </sensor>
+  <keyframe>
+    <key name="home" qpos="0 0 0.48 1 0 0 0 0 0.85 -1.7 0 0.85 -1.7 0 0.85 -1.7 0 0.85 -1.7 0 1.57 -1.3485 0 0 0 0 0" ctrl="0 0 0 0 0 0 0 0 0 0 0 0 0 1.57 -1.3485 0 0 0 0" />
+  </keyframe>
+</mujoco>

@@ -1,0 +1,56 @@
+[
+  {
+    "path": "piper_tracer",
+    "commit": "f643487ecb82b2a08c55f5693b977e6a4f6803a1",
+    "remote": "https://github.com/swaaniida/pico-piper-teleop.git",
+    "status": "?? log/\n?? src/XRoboToolkit-Native-Video-Viewer/\n?? src/XRoboToolkit-RobotVision-PC/\n?? src/XRoboToolkit-Unity-Client/\n"
+  },
+  {
+    "path": "tracer_ros2_ws/src/tracer_ros2",
+    "commit": "832ea9a48fe725d47d766a099d358062ea2f0f31",
+    "remote": "https://github.com/agilexrobotics/tracer_ros2.git",
+    "status": " M tracer_base/include/tracer_base/tracer_messenger.hpp\n M tracer_msgs/msg/TracerStatus.msg\n"
+  },
+  {
+    "path": "tracer_ros2_ws/src/ugv_sdk",
+    "commit": "58436e9c1732474566e249ce7f726e12e26304d6",
+    "remote": "https://github.com/westonrobot/ugv_sdk.git",
+    "status": ""
+  },
+  {
+    "path": "piper_ros2_ws/src/agx_arm_ros",
+    "commit": "505111406c9b9f8e8bce377d9d50c04fc8590b02",
+    "remote": "https://github.com/agilexrobotics/agx_arm_ros.git",
+    "status": ""
+  },
+  {
+    "path": "piper_tracer/src/XRoboToolkit-Native-Video-Viewer",
+    "commit": "7bc29755ea9004f2fe1d9e68348ca770ef30e4f5",
+    "remote": "https://github.com/XR-Robotics/XRoboToolkit-Native-Video-Viewer.git",
+    "status": ""
+  },
+  {
+    "path": "piper_tracer/src/XRoboToolkit-PC-Service-Pybind",
+    "commit": "c64ccf6acd577a333e03b66fafe8efeeceb511b1",
+    "remote": "https://github.com/XR-Robotics/XRoboToolkit-PC-Service-Pybind.git",
+    "status": ""
+  },
+  {
+    "path": "piper_tracer/src/XRoboToolkit-RobotVision-PC",
+    "commit": "d8ad2b9db3a711d55633830658a625ef32546fb4",
+    "remote": "https://github.com/XR-Robotics/XRoboToolkit-RobotVision-PC.git",
+    "status": ""
+  },
+  {
+    "path": "piper_tracer/src/XRoboToolkit-Unity-Client",
+    "commit": "cdc53166b0bf412efae71046c6a225eb5091605f",
+    "remote": "https://github.com/XR-Robotics/XRoboToolkit-Unity-Client.git",
+    "status": " M Assets/Main.unity\n M Assets/Scripts/Camera/RemoteCameraWindow.cs\n M Assets/Scripts/Conf/VideoSourceManager.cs\n M Assets/Scripts/Li/SampleRT.shader\n M Assets/Scripts/Li/SetLERE.cs\n M Assets/Scripts/Li/toggle-objects-script.cs\n M Assets/Scripts/Main.cs\n M Assets/StreamingAssets/video_source.yml\n M ProjectSettings/ProjectSettings.asset\n?? Assets/Editor/Build/LocalViewBuilder.cs\n?? Assets/Editor/Build/LocalViewBuilder.cs.meta\n"
+  },
+  {
+    "path": "piper_tracer/src/piper_sdk",
+    "commit": "c05c5454b1cf61c05ad26385e0c0a3aa6d3c7bad",
+    "remote": "https://github.com/agilexrobotics/piper_sdk.git",
+    "status": ""
+  }
+]
